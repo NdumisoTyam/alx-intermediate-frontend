@@ -1,0 +1,19 @@
+# 0-installation-script.ps1
+# Documenting SASS install steps on Windows (PowerShell)
+
+# 1. Verify npm is installed and note its version
+Write-Host "Checking npm version…"
+PS> npm -v
+# → 11.5.2
+
+# 2. Install SASS compiler (v3.7.4) as a dev dependency in the current project
+Write-Host "Installing sass@3.7.4 locally…"
+PS> npm install --save-dev sass@3.7.4
+
+# 3. (Optional) Install SASS globally so you can call `sass` from anywhere
+# PS> npm install -g sass@3.7.4
+
+# 4. Verify the installed SASS version
+Write-Host "Verifying sass version…"
+PS> npx sass --version
+# → 3.7.4
